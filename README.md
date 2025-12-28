@@ -2,7 +2,7 @@
 
 ### Advisory Partner Solutions Architect | Generative AI | Cloud & Data Architecture
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/babu-srinivasan)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/babusrinivasan)
 [![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com)
 
 ---
@@ -119,8 +119,7 @@ I'm always interested in discussing:
 - 🎯 Partner ecosystem enablement
 
 ### Find me on:
-- 💼 [LinkedIn](https://linkedin.com/in/babu-srinivasan)
-- 📧 Email: [Your professional email]
+- 💼 [LinkedIn](https://linkedin.com/in/babusrinivasan)
 - 🌐 Location: Bengaluru, Karnataka, India
 
 ---
