@@ -1,148 +1,87 @@
-# Hi there, I'm Babu Srinivasan 👋
+# Babu Srinivasan
 
-### Advisory Partner Solutions Architect | Generative AI | Cloud & Data Architecture
+**Enterprise AI Automation Architect · AI Governance & Observability · Fractional CTO**
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/babusrinivasan)
-[![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)](https://www.mongodb.com)
-
----
-
-## 🚀 About Me
-
-With **20+ years** in Information Technology, I specialize in architecting enterprise-scale AI solutions, cloud migrations, and data platforms. Currently serving as an **Advisory Partner Solutions Architect at MongoDB**, I enable global partner ecosystems and drive transformative cloud-first strategies.
-
-**What I Do:**
-- 🧠 Design **Generative AI** and **AI/ML** solutions at enterprise scale
-- ☁️ Architect multi-cloud solutions across **AWS, Azure, and GCP**
-- 📊 Lead large-scale **data migration** and **modernization** initiatives
-- 🤝 Enable **Global Systems Integrators** with reference architectures
-- 📝 Share knowledge through **technical blogs** and **public speaking**
+| 20+ years in enterprise IT | 50+ AI agents deployed | 100% auditable agent logs | $0 → production |
+|---|---|---|---|
 
 ---
 
-## 💼 Professional Highlights
+## What I solve for CEOs and CISOs
 
-### Current Role: MongoDB (2022 - Present)
-**Advisory Partner Solutions Architect - APAC**
+**AI automation from scratch**
+I deploy multi-agent systems that actually run in production — not slide decks. Every agent action is signed, timestamped, and logged to an immutable audit trail your compliance team can stand behind.
 
-- 🏗️ Delivered **20+ reference architectures** for cloud partner integrations
-- 📈 Spearheaded solution channels with GSIs/RSIs, driving revenue growth
-- 🎤 Presented at **5+ public engagements** on AI/ML and data architecture
-- 📚 Authored **10+ technical blogs** on AWS-MongoDB integrations
-- 🔧 Pioneered solutions with **Atlas Vector Search**, **Amazon Bedrock**, and **serverless technologies**
+**Governance you can show auditors**
+Cryptographically signed agent logs, role-scoped permissions, and policy guardrails baked in at the architecture layer — not bolted on after. Built for SOC 2, ISO 27001, and regulatory environments.
 
-### Previous Experience
+**Performance & observability**
+Token cost tracking, latency dashboards, hallucination rate monitors, and drift detection — so you know when your AI is working and when it isn't, before your customers do.
 
-**Tata Consultancy Services** (2014 - 2022)
-- Led **15+ direct client accounts** in EMEA, primarily in banking
-- Managed multi-million dollar cloud migration projects
-- Built offshore technical architecture teams from scratch
-- Executed **50+ seamless End-of-Life migrations** (Oracle, .Net, Java, Cloud)
-
-**Johnson & Johnson, Dell, PepsiCo, Credit Suisse** (2005 - 2014)
-- RedPrairie WMS implementation across 5 J&J locations
-- Managed DBA teams of 20+ members
-- Database consulting and ERP integrations
-
-**Ashok Leyland Ltd** (1996 - 2005)
-- Team Lead for ERP development
-- Started my technical journey in automotive manufacturing
+**Optimize existing AI landscapes**
+If you've already invested in AI tooling that isn't delivering ROI — I diagnose the gaps, re-architect the pipelines, and cut your inference costs without sacrificing capability.
 
 ---
 
-## 🛠️ Technical Expertise
+## Who I work with
 
-### Cloud & Architecture
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat&logo=amazon-aws)
-![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat&logo=microsoft-azure)
-![GCP](https://img.shields.io/badge/-GCP-4285F4?style=flat&logo=google-cloud)
+Startups moving fast who can't afford an AI disaster. MSMEs and SMEs building their first automation layer. Enterprises with complex compliance requirements. I'm the person you bring in when the stakes are too high to experiment blindly.
 
-### AI & Data
-![Generative AI](https://img.shields.io/badge/-Generative_AI-412991?style=flat)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Vector Search](https://img.shields.io/badge/-Vector_Search-00684A?style=flat)
-
-### Specializations
-- **Generative AI**: RAG architectures, LLM orchestration, AI agents
-- **Application Modernization**: Microservices, event-driven systems, serverless
-- **Data Architecture**: Migration strategies, performance optimization, governance
-- **Cloud Migration**: Multi-cloud strategies, hybrid architectures, cost optimization
+`Startups` `MSMEs / SMEs` `Enterprises` `Advisory engagements` `Fractional CTO roles`
 
 ---
 
-## 🎓 Certifications
+## Core specialisations
 
-- ☁️ **AWS Certified Solutions Architect**
-- ☁️ **Azure Certified Solutions Architect** (AZ-303)
-- ☁️ **GCP Certified Solutions Architect**
-- 📊 **Oracle Certified Professional** (12c)
-- 📋 **PMP Certified** (Project Management Professional)
-- 🔧 **ITIL Certified**
-- 🤖 **AI Agents Fundamentals**
-
----
-
-## 🏆 Industry Recognition
-
-- 🥇 **Best Team of the Year** Award
-- 📝 Regular contributor to technical blogs on AI/ML and cloud architecture
-- 🎤 Speaker at industry conferences and partner enablement sessions
-- 🤝 Recognized for building strategic partnerships with major cloud providers
+- Agentic AI system design
+- Signed + immutable agent audit logs
+- RAG pipelines & vector search
+- LLM cost & latency optimisation
+- AI governance frameworks
+- Observability & drift detection
+- Multi-cloud AI deployment (AWS · Azure · GCP)
+- Policy guardrails & RBAC
 
 ---
 
-## 📊 GitHub Activity
+## Technical stack
 
-<!-- GitHub stats will auto-populate on your profile -->
-
----
-
-## 🔭 Current Focus
-
-I'm currently working on:
-- 🧠 Building comprehensive **Generative AI reference architectures**
-- 🏗️ Developing **enterprise-grade AI solution patterns**
-- 📚 Creating educational content on **multi-cloud AI strategies**
-- 🤝 Enabling partners with **production-ready AI/ML implementations**
-
-Check out my **[Enterprise AI Solution Architect Portfolio](https://github.com/babuvenky76/Enterprise_AI_Solution_Architect_Portfolio)** for comprehensive reference architectures!
+**AI & Agents:** LangChain · LlamaIndex · Amazon Bedrock · Vertex AI · OpenAI · Anthropic Claude
+**Databases & Vector Search:** MongoDB Atlas Vector Search · PostgreSQL · pgvector · Oracle
+**Cloud:** AWS (Bedrock, Lambda, ECS, SageMaker) · Azure (AI Services, AKS) · GCP (Vertex AI)
+**Observability:** LangSmith · Weights & Biases · custom audit log pipelines · OpenTelemetry
+**Languages:** Python · JavaScript · Java · SQL
 
 ---
 
-## 💬 Let's Connect!
+## Background
 
-I'm always interested in discussing:
-- 🤖 Generative AI and LLM applications
-- ☁️ Cloud transformation strategies
-- 📊 Scalable data architectures
-- 🏢 Enterprise AI adoption
-- 🎯 Partner ecosystem enablement
+**MongoDB** (2022–present) — Advisory Partner Solutions Architect, APAC. Delivered 20+ reference architectures for AI-native cloud integrations. Pioneered Atlas Vector Search and Amazon Bedrock solutions for GSI/RSI partners. Presented at 5+ public engagements on AI/ML and data architecture.
 
-### Find me on:
-- 💼 [LinkedIn](https://linkedin.com/in/babusrinivasan)
-- 🌐 Location: Bengaluru, Karnataka, India
+**TCS** (2014–2022) — Led 15+ EMEA banking accounts through multi-million dollar cloud migrations. Built and scaled offshore architecture teams from scratch. Executed 50+ end-of-life migrations across Oracle, .NET, and Java platforms.
+
+**J&J · Dell · PepsiCo · Credit Suisse** (2005–2014) — Deep enterprise delivery across manufacturing, finance, and FMCG. Managed DBA teams of 20+.
+
+**Ashok Leyland** (1996–2005) — Team Lead, ERP development. Where the technical journey began.
 
 ---
 
-## 📈 Languages & Skills
+## Certifications
 
-**Programming & Scripting**: Python, Java, .NET, SQL, JavaScript  
-**Databases**: MongoDB, Oracle, PostgreSQL, SQL Server, Sybase  
-**Cloud Platforms**: AWS (Bedrock, Lambda, ECS), Azure (AI Services, AKS), GCP (Vertex AI)  
-**AI/ML Tools**: LangChain, Vector Databases, Embeddings, RAG Systems  
-**Integration**: Apache Kafka, Event-driven architectures, Microservices  
-**Spoken Languages**: English, Tamil (Native), Hindi, Kannada
-
----
-
-## 🎯 Philosophy
-
-> "I thrive at the intersection of technology and business, driving adoption through actionable insights and robust architectures."
-
-My approach combines deep technical expertise with business acumen, ensuring solutions not only work technically but deliver measurable business value. From **$0 open-source POCs** to **enterprise-scale production systems**, I architect for scalability, cost-efficiency, and vendor neutrality.
+- AWS Certified Solutions Architect
+- Azure Certified Solutions Architect (AZ-303)
+- GCP Certified Solutions Architect
+- Oracle Certified Professional (12c)
+- PMP Certified
+- ITIL Certified
+- AI Agents Fundamentals
 
 ---
 
-⭐️ **Looking for AI/Cloud architecture expertise?** Check out my repositories or reach out for collaboration!
+> *"I don't just design AI systems — I make them auditable, governable, and observable. Because when an agent acts on behalf of your business, you need to know exactly what it did, why, and who authorised it."*
 
-*Building the future of enterprise AI, one architecture at a time.*
+---
+
+📍 Levittown, Pennsylvania (India - Remote) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/babusrinivasan) &nbsp;·&nbsp; babu@smarthausgroup.com
+
+**Looking to automate with confidence? Check out my repositories or reach out directly.**
